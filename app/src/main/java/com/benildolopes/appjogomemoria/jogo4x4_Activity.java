@@ -594,7 +594,7 @@ public class jogo4x4_Activity extends AppCompatActivity {
             imagem.setImageResource(imagemJogo2);
             cliquesBomba ++;
             if (cliquesBomba == 2){
-                Toast.makeText(this, "Se Lascou!", Toast.LENGTH_LONG).show();
+                Toast.makeText(this, "você perdeu!", Toast.LENGTH_LONG).show();
                 Intent i = new Intent(getApplication(), bomba_Activity.class);
                 startActivity(i);
                 fimDeJogo();
@@ -636,7 +636,7 @@ public class jogo4x4_Activity extends AppCompatActivity {
             imagem.setImageResource(imagemJogo10);
             cliquesBomba ++;
             if (cliquesBomba == 2){
-                Toast.makeText(this, "Se Lascou!", Toast.LENGTH_LONG).show();
+                Toast.makeText(this, "você perdeu!", Toast.LENGTH_LONG).show();
                 Intent i = new Intent(getApplication(), bomba_Activity.class);
                 startActivity(i);
                 fimDeJogo();
@@ -942,7 +942,7 @@ public class jogo4x4_Activity extends AppCompatActivity {
             //Se ganhar avança para próxima etapa
             Intent trocaTela = new Intent(getApplication(), jogo5x4_Activity.class);
             startActivity(trocaTela);
-            Toast.makeText(this, "Cuidado com dona Celma", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "Cuidado com a bomba", Toast.LENGTH_LONG).show();
 
             //Verifica se o som está ligado para executar o som de nível completado
             somTrocaTela();

@@ -436,7 +436,7 @@ public class jogo2x2MainActivity extends AppCompatActivity {
 
                 //Verifica se o som está ligado para executar o som de nível completado
                 somTrocaTela();
-                Toast.makeText(this, "Cuidado com dona Celma", Toast.LENGTH_LONG).show();
+                Toast.makeText(this, "Cuidado com a bomba", Toast.LENGTH_LONG).show();
 
                 //Encerro a tela dessa fase
                 finish();

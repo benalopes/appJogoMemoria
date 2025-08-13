@@ -693,7 +693,7 @@ public class jogo5x4_Activity extends AppCompatActivity {
             imagem.setImageResource(imagemJogo2);
             cliquesBomba ++;
             if (cliquesBomba == 2){
-                Toast.makeText(this, "Se Lascou!", Toast.LENGTH_LONG).show();
+                Toast.makeText(this, "você perdeu!", Toast.LENGTH_LONG).show();
                 Intent i = new Intent(getApplication(), bomba_Activity.class);
                 startActivity(i);
                 fimDeJogo();
@@ -743,7 +743,7 @@ public class jogo5x4_Activity extends AppCompatActivity {
             imagem.setImageResource(imagemJogo12);
             cliquesBomba ++;
             if (cliquesBomba == 2){
-                Toast.makeText(this, "Se Lascou!", Toast.LENGTH_LONG).show();
+                Toast.makeText(this, "você perdeu!", Toast.LENGTH_LONG).show();
                 Intent i = new Intent(getApplication(), bomba_Activity.class);
                 startActivity(i);
                 fimDeJogo();
